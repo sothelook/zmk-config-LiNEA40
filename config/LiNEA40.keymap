@@ -57,7 +57,7 @@
         layers = <SCROLL>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -115,6 +115,26 @@
         tab {
             bindings = <&kp TAB>;
             key-positions = <10 11>;
+        };
+
+        BringForward {
+            bindings = <&kp LG(RBKT)>;
+            key-positions = <2 3>;
+        };
+
+        BringToFront {
+            bindings = <&kp LG(LS(RBKT))>;
+            key-positions = <3 4>;
+        };
+
+        SendBackward {
+            bindings = <&kp LG(LBKT)>;
+            key-positions = <22 23>;
+        };
+
+        SendToBack {
+            bindings = <&kp LG(LS(LEFT_BRACKET))>;
+            key-positions = <24 23>;
         };
     };
 
