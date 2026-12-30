@@ -269,3 +269,7 @@ combos:
   k: '&mkp MB5'
 - p: [13, 14]
   k: '-'
+- p: [0, 1]
+  k: ESCAPE
+- p: [10, 11]
+  k: TAB
