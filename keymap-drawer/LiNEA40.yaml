@@ -29,9 +29,9 @@ layers:
   - N
   - M
   - ','
+  - UP
   - .
-  - /
-  - {t: TAB, h: LEFT SHIFT}
+  - LEFT SHIFT
   - LEFT CONTROL
   - {t: LANG2, h: LEFT ALT}
   - {t: ▽, type: trans}
@@ -39,9 +39,9 @@ layers:
   - BACKSPACE
   - {t: SPACE, h: '2'}
   - {t: LANG1, h: '6'}
-  - Func
-  - TAB
-  - ESCAPE
+  - LEFT
+  - DOWN
+  - RIGHT
   Func:
   - /
   - '7'
@@ -81,7 +81,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: LEFT, type: held}
+  - LEFT
   - DOWN
   - RIGHT
   '2':
@@ -114,7 +114,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - UP ARROW
-  - {t: ▽, type: trans}
+  - /
   - '&studio_unlock'
   - '&caps_word'
   - {t: ▽, type: trans}
